@@ -1,0 +1,15 @@
+{
+  "name": "caremerge-test",
+  "version": "1.0.0",
+  "description": "Async control flow assessment - callbacks, async.js, promises",
+  "scripts": {
+    "task1": "node task1-callbacks.js",
+    "task2": "node task2-async.js",
+    "task3": "node task3-promises.js",
+    "bonus": "node bonus-rxjs.js"
+  },
+  "dependencies": {
+    "async": "^3.2.5",
+    "rxjs": "^7.8.1"
+  }
+}
